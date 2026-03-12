@@ -3,6 +3,7 @@
 [![PipraPay](https://img.shields.io/badge/Platform-PipraPay-blue.svg)](https://piprapay.com)
 [![Binance](https://img.shields.io/badge/Payment-Binance-yellow.svg)](https://binance.com)
 [![PHP](https://img.shields.io/badge/PHP-%3E%3D%207.4-777bb4.svg)](https://php.net)
+[![License](https://img.shields.io/badge/License-AGPL%20v3-orange.svg)](LICENSE)
 
 A high-performance, automated payment gateway integration for accepting **Binance** payments on the **PipraPay** platform. This gateway leverages the Binance C2C/Transfer API to provide real-time payment verification using unique order numbers.
 
