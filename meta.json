@@ -1,0 +1,6 @@
+{
+  "type": "plugins",
+  "slug": "binance-personal-api",
+  "name": "Binance Personal API",
+  "mrdr": "payment-gateway"
+}
